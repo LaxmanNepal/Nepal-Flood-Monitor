@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-10T20:02:33.418712+00:00",
+  "checked_at": "2026-12-11T10:05:38.578929+00:00",
   "source": "DHM Rainfall Watch / BIPAD",
   "source_url": "https://dhm.gov.np/hydrology/rainfall-watch-map",
   "status": "STALE",
   "stations_found": 1000,
-  "stations_with_coordinates": 1000,
+  "stations_with_coordinates": 996,
   "message": "Source reachable, but latest rainfall observation is stale."
 }
